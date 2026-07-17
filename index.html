@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Macro-Liquidity Visualizer</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <!-- Main UI Panel -->
+    <div id="ui-panel">
+      <h1>Macro Liquidity Flows</h1>
+      
+      <div class="timeline-controls">
+        <button class="active">Day</button>
+        <button>Week</button>
+        <button>Month</button>
+        <button>Year</button>
+      </div>
+
+      <div class="legend">
+        <div class="legend-item" data-id="treasuries"><span class="dot treasuries"></span> Treasury Bonds</div>
+        <div class="legend-item" data-id="corporate"><span class="dot corporate"></span> Corporate Credit</div>
+        <div class="legend-item" data-id="equities"><span class="dot equities"></span> Global Equities</div>
+        <div class="legend-item" data-id="realestate"><span class="dot realestate"></span> Real Estate</div>
+        <div class="legend-item" data-id="commodities"><span class="dot commodities"></span> Commodities</div>
+        <div class="legend-item" data-id="crypto"><span class="dot crypto"></span> Digital Assets</div>
+        <div class="legend-item" data-id="cash"><span class="dot cash"></span> Cash Reserves</div>
+      </div>
+    </div>
+
+    <!-- Container for dynamic text labels and transfer rates -->
+    <div id="labels-container"></div>
+
+    <!-- The 3D Canvas Container -->
+    <div id="app"></div>
+    
+    <!-- Script Execution -->
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

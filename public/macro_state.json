@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-07-17T22:37:15.707Z",
+  "continents": {
+    "equities": {
+      "momentum": -1.01
+    },
+    "cash": {
+      "momentum": 0.02
+    },
+    "treasuries": {
+      "momentum": -0.61
+    },
+    "crypto": {
+      "momentum": -0.3
+    },
+    "commodities": {
+      "momentum": 3.57
+    },
+    "realestate": {
+      "momentum": -0.05
+    },
+    "corporate": {
+      "momentum": -0.19
+    }
+  },
+  "pipelines": [
+    {
+      "from": "treasuries",
+      "to": "equities",
+      "velocity": -0.4
+    },
+    {
+      "from": "cash",
+      "to": "crypto",
+      "velocity": -0.33
+    },
+    {
+      "from": "equities",
+      "to": "cash",
+      "velocity": 1.03
+    },
+    {
+      "from": "commodities",
+      "to": "equities",
+      "velocity": -4.58
+    },
+    {
+      "from": "cash",
+      "to": "realestate",
+      "velocity": -0.07
+    },
+    {
+      "from": "treasuries",
+      "to": "corporate",
+      "velocity": 0.42
+    },
+    {
+      "from": "corporate",
+      "to": "equities",
+      "velocity": -0.82
+    }
+  ]
+}
